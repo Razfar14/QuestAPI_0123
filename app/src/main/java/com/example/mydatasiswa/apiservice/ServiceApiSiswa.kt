@@ -16,9 +16,9 @@ interface ServiceApiSiswa {
     suspend fun postSiswa(@Body dataSiswa: DataSiswa): retrofit2.Response<Void>
 
     @GET("baca1Teman.php/{id}")
-    suspend fun getSiswa(@Query("id") id: String): DataSiswa
+    suspend fun getSatuSiswa(@Query("id") id: Int): DataSiswa
 
-    @PUT("editTM.php")
+    @PUT("editTM.php/{id}")
     suspend fun editSatuSiswa(
         @Query("id") id: Int,
         @Body dataSiswa: DataSiswa
@@ -27,5 +27,3 @@ interface ServiceApiSiswa {
     @DELETE("deleteTM.php/{id}")
     suspend fun hapusSatuSiswa(@Query("id") id: Int): retrofit2.Response<Void>
 }
-
-
