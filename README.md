@@ -11,5 +11,6 @@
 ### 4. Update / Edit Data
 **Tampilan Aplikasi:**
 <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/45e0e2fa-2b84-4218-90b1-9eb91e789150" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/c6fe5d8b-8d93-480d-a7a5-ddd4125461f3" />
 
 
