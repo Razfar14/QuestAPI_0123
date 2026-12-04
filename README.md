@@ -15,6 +15,8 @@
 ### 5. Delete / Hapus Data
 **Tampilan Aplikasi:**
 <img width="1080" height="2400" alt="Screenshot_20261204_221714" src="https://github.com/user-attachments/assets/a19bdb27-b1ac-4ba8-81f6-5a8fd8498ba3" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/7a7afc1b-6780-4425-87cc-f8e437c1b796" />
+
 
 
 
