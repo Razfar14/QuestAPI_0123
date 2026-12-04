@@ -5,4 +5,6 @@
 ### 2. Create / Tambah Data
 **Tampilan Aplikasi:**
 <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/f5237ee3-15ab-490d-a0e2-45c7aa7ef486" />
+### 3. Read Detail Data
+**Tampilan Aplikasi:**
 
